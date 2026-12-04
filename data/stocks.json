@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 07:03",
+  "updated": "2026-12-04 03:10",
   "stocks": {
     "0050": {
       "code": "0050",
@@ -755,21 +755,21 @@
       "code": "00878",
       "name": "國泰永續高股息",
       "sector": "ETF",
-      "currentPrice": 29.84,
-      "change": 1.98,
+      "currentPrice": 29.77,
+      "change": 0.78,
       "high": 35.75,
       "low": 27.51,
-      "k": 42.4,
-      "d": 32.4,
-      "kd": 42.4,
-      "ma5": 29.61,
-      "ma20": 31.31,
+      "k": 59.5,
+      "d": 49.6,
+      "kd": 59.5,
+      "ma5": 29.68,
+      "ma20": 30.75,
       "maGolden": false,
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 108334,
+      "avgVol20": 91547,
       "hitFib": null,
       "fibLevels": [
         {
@@ -862,30 +862,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-16",
-          "open": 35.3,
-          "high": 35.75,
-          "low": 35.3,
-          "close": 35.53,
-          "volume": 24854
-        },
-        {
-          "date": "2026-10-19",
-          "open": 35.21,
-          "high": 35.27,
-          "low": 35.03,
-          "close": 35.15,
-          "volume": 46567
-        },
-        {
-          "date": "2026-10-20",
-          "open": 35.0,
-          "high": 35.15,
-          "low": 34.81,
-          "close": 34.88,
-          "volume": 48635
-        },
         {
           "date": "2026-10-21",
           "open": 35.34,
@@ -1101,27 +1077,51 @@
           "low": 29.5,
           "close": 29.84,
           "volume": 42144
+        },
+        {
+          "date": "2026-12-01",
+          "open": 29.94,
+          "high": 30.31,
+          "low": 29.81,
+          "close": 29.97,
+          "volume": 41985
+        },
+        {
+          "date": "2026-12-02",
+          "open": 30.47,
+          "high": 30.47,
+          "low": 29.54,
+          "close": 29.54,
+          "volume": 45196
+        },
+        {
+          "date": "2026-12-03",
+          "open": 29.51,
+          "high": 29.89,
+          "low": 29.4,
+          "close": 29.77,
+          "volume": 30793
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-24",
-          "score": 3
-        },
-        {
-          "date": "2026-11-25",
-          "score": 1
-        },
-        {
-          "date": "2026-11-26",
-          "score": 2
-        },
         {
           "date": "2026-11-27",
           "score": 3
         },
         {
           "date": "2026-11-30",
+          "score": 0
+        },
+        {
+          "date": "2026-12-01",
+          "score": 0
+        },
+        {
+          "date": "2026-12-02",
+          "score": 1
+        },
+        {
+          "date": "2026-12-03",
           "score": 0
         }
       ]
@@ -6350,7 +6350,7 @@
           "high": 4595.0,
           "low": 4245.0,
           "close": 4595.0,
-          "volume": 5806
+          "volume": 5812
         }
       ],
       "scoreHistory": [
@@ -7144,7 +7144,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 50990,
+      "avgVol20": 51004,
       "hitFib": null,
       "fibLevels": [
         {
@@ -7475,7 +7475,7 @@
           "high": 2330.0,
           "low": 2280.0,
           "close": 2315.0,
-          "volume": 24847
+          "volume": 25137
         }
       ],
       "scoreHistory": [
@@ -7519,7 +7519,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 14698,
+      "avgVol20": 14700,
       "hitFib": 0.618,
       "fibLevels": [
         {
@@ -7850,7 +7850,7 @@
           "high": 4045.0,
           "low": 3890.0,
           "close": 3995.0,
-          "volume": 8888
+          "volume": 8919
         }
       ],
       "scoreHistory": [
@@ -8975,7 +8975,7 @@
           "high": 372.5,
           "low": 349.0,
           "close": 369.0,
-          "volume": 36652
+          "volume": 36656
         }
       ],
       "scoreHistory": [
@@ -10144,7 +10144,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 2830,
+      "avgVol20": 2831,
       "hitFib": null,
       "fibLevels": [
         {
@@ -10475,7 +10475,7 @@
           "high": 6680.0,
           "low": 6210.0,
           "close": 6620.0,
-          "volume": 2671
+          "volume": 2697
         }
       ],
       "scoreHistory": [
@@ -12380,22 +12380,22 @@
       "code": "6182",
       "name": "合晶",
       "sector": "半導體",
-      "currentPrice": 74.1,
-      "change": 4.81,
+      "currentPrice": 71.2,
+      "change": -3.91,
       "high": 194.5,
       "low": 52.4,
       "k": 75.2,
-      "d": 58.5,
+      "d": 64.1,
       "kd": 75.2,
-      "ma5": 69.88,
-      "ma20": 70.36,
-      "maGolden": false,
+      "ma5": 71.46,
+      "ma20": 70.48,
+      "maGolden": true,
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 24278,
-      "hitFib": null,
+      "avgVol20": 23332,
+      "hitFib": 0.786,
       "fibLevels": [
         {
           "ratio": 0,
@@ -12487,14 +12487,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 113.0,
-          "high": 113.0,
-          "low": 104.0,
-          "close": 104.5,
-          "volume": 22691
-        },
         {
           "date": "2026-10-23",
           "open": 104.5,
@@ -12725,14 +12717,18 @@
           "high": 74.8,
           "low": 70.2,
           "close": 74.1,
-          "volume": 18895
+          "volume": 18768
+        },
+        {
+          "date": "2026-12-04",
+          "open": 75.5,
+          "high": 75.5,
+          "low": 70.7,
+          "close": 71.2,
+          "volume": 10928
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 1
-        },
         {
           "date": "2026-11-30",
           "score": 0
@@ -12748,6 +12744,10 @@
         {
           "date": "2026-12-03",
           "score": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 2
         }
       ]
     },
@@ -13475,7 +13475,7 @@
           "high": 4220.0,
           "low": 3960.0,
           "close": 4200.0,
-          "volume": 2754
+          "volume": 2759
         }
       ],
       "scoreHistory": [
@@ -14630,21 +14630,21 @@
       "code": "6187",
       "name": "萬潤",
       "sector": "封裝設備",
-      "currentPrice": 857.0,
-      "change": 5.28,
+      "currentPrice": 825.0,
+      "change": -3.73,
       "high": 1680.0,
       "low": 576.0,
-      "k": 72.1,
-      "d": 58.6,
-      "kd": 72.1,
-      "ma5": 792.8,
-      "ma20": 812.8,
-      "maGolden": false,
+      "k": 68.9,
+      "d": 62.0,
+      "kd": 68.9,
+      "ma5": 819.2,
+      "ma20": 810.85,
+      "maGolden": true,
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 2521,
+      "avgVol20": 2442,
       "hitFib": null,
       "fibLevels": [
         {
@@ -14737,14 +14737,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 1350.0,
-          "high": 1360.0,
-          "low": 1260.0,
-          "close": 1260.0,
-          "volume": 1929
-        },
         {
           "date": "2026-10-23",
           "open": 1260.0,
@@ -14975,14 +14967,18 @@
           "high": 862.0,
           "low": 816.0,
           "close": 857.0,
-          "volume": 2121
+          "volume": 2057
+        },
+        {
+          "date": "2026-12-04",
+          "open": 863.0,
+          "high": 871.0,
+          "low": 825.0,
+          "close": 825.0,
+          "volume": 1104
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 1
-        },
         {
           "date": "2026-11-30",
           "score": 0
@@ -14998,6 +14994,10 @@
         {
           "date": "2026-12-03",
           "score": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 1
         }
       ]
     },
@@ -15005,21 +15005,21 @@
       "code": "6640",
       "name": "均華",
       "sector": "封裝設備",
-      "currentPrice": 797.0,
-      "change": 7.7,
+      "currentPrice": 784.0,
+      "change": -1.63,
       "high": 1320.0,
       "low": 525.0,
-      "k": 82.8,
-      "d": 66.7,
-      "kd": 82.8,
-      "ma5": 732.8,
-      "ma20": 715.4,
-      "maGolden": true,
+      "k": 84.0,
+      "d": 72.5,
+      "kd": 84.0,
+      "ma5": 758.0,
+      "ma20": 719.3,
+      "maGolden": false,
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 176,
+      "avgVol20": 166,
       "hitFib": null,
       "fibLevels": [
         {
@@ -15112,14 +15112,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 968.0,
-          "high": 975.0,
-          "low": 925.0,
-          "close": 926.0,
-          "volume": 205
-        },
         {
           "date": "2026-10-23",
           "open": 926.0,
@@ -15350,14 +15342,18 @@
           "high": 797.0,
           "low": 748.0,
           "close": 797.0,
-          "volume": 132
+          "volume": 127
+        },
+        {
+          "date": "2026-12-04",
+          "open": 798.0,
+          "high": 815.0,
+          "low": 780.0,
+          "close": 784.0,
+          "volume": 93
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 0
-        },
         {
           "date": "2026-11-30",
           "score": 0
@@ -15373,6 +15369,10 @@
         {
           "date": "2026-12-03",
           "score": 1
+        },
+        {
+          "date": "2026-12-04",
+          "score": 0
         }
       ]
     },
@@ -15380,21 +15380,21 @@
       "code": "8027",
       "name": "鈦昇",
       "sector": "封裝設備",
-      "currentPrice": 126.5,
-      "change": 3.27,
+      "currentPrice": 122.5,
+      "change": -3.16,
       "high": 261.0,
       "low": 91.0,
-      "k": 78.3,
-      "d": 58.7,
-      "kd": 78.3,
-      "ma5": 118.7,
-      "ma20": 122.22,
+      "k": 79.5,
+      "d": 65.7,
+      "kd": 79.5,
+      "ma5": 121.7,
+      "ma20": 122.04,
       "maGolden": false,
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 1453,
+      "avgVol20": 1368,
       "hitFib": null,
       "fibLevels": [
         {
@@ -15487,14 +15487,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 192.5,
-          "high": 192.5,
-          "low": 176.0,
-          "close": 176.0,
-          "volume": 2057
-        },
         {
           "date": "2026-10-23",
           "open": 176.0,
@@ -15725,14 +15717,18 @@
           "high": 127.0,
           "low": 121.0,
           "close": 126.5,
-          "volume": 946
+          "volume": 935
+        },
+        {
+          "date": "2026-12-04",
+          "open": 128.0,
+          "high": 128.0,
+          "low": 122.5,
+          "close": 122.5,
+          "volume": 523
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 1
-        },
         {
           "date": "2026-11-30",
           "score": 0
@@ -15747,6 +15743,10 @@
         },
         {
           "date": "2026-12-03",
+          "score": 0
+        },
+        {
+          "date": "2026-12-04",
           "score": 0
         }
       ]
@@ -16130,21 +16130,21 @@
       "code": "5443",
       "name": "均豪",
       "sector": "封裝設備",
-      "currentPrice": 81.0,
-      "change": 3.05,
+      "currentPrice": 80.2,
+      "change": -0.99,
       "high": 127.0,
       "low": 58.4,
-      "k": 78.5,
-      "d": 65.1,
-      "kd": 78.5,
-      "ma5": 77.54,
-      "ma20": 77.18,
-      "maGolden": true,
+      "k": 78.9,
+      "d": 69.7,
+      "kd": 78.9,
+      "ma5": 79.28,
+      "ma20": 77.4,
+      "maGolden": false,
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 905,
+      "avgVol20": 833,
       "hitFib": null,
       "fibLevels": [
         {
@@ -16237,14 +16237,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 105.5,
-          "high": 106.0,
-          "low": 99.4,
-          "close": 99.4,
-          "volume": 1282
-        },
         {
           "date": "2026-10-23",
           "open": 99.4,
@@ -16475,14 +16467,18 @@
           "high": 82.0,
           "low": 78.9,
           "close": 81.0,
-          "volume": 718
+          "volume": 707
+        },
+        {
+          "date": "2026-12-04",
+          "open": 81.9,
+          "high": 82.0,
+          "low": 79.8,
+          "close": 80.2,
+          "volume": 252
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 1
-        },
         {
           "date": "2026-11-30",
           "score": 0
@@ -16498,6 +16494,10 @@
         {
           "date": "2026-12-03",
           "score": 1
+        },
+        {
+          "date": "2026-12-04",
+          "score": 0
         }
       ]
     },
@@ -18769,7 +18769,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 21169,
+      "avgVol20": 21173,
       "hitFib": null,
       "fibLevels": [
         {
@@ -19100,7 +19100,7 @@
           "high": 1235.0,
           "low": 1145.0,
           "close": 1235.0,
-          "volume": 21093
+          "volume": 21169
         }
       ],
       "scoreHistory": [
@@ -20225,7 +20225,7 @@
           "high": 3070.0,
           "low": 2865.0,
           "close": 3045.0,
-          "volume": 3457
+          "volume": 3464
         }
       ],
       "scoreHistory": [
@@ -20630,21 +20630,21 @@
       "code": "6203",
       "name": "海韻電",
       "sector": "散熱",
-      "currentPrice": 42.1,
-      "change": -3.11,
+      "currentPrice": 41.6,
+      "change": -1.19,
       "high": 66.21,
       "low": 41.0,
-      "k": 27.9,
-      "d": 37.4,
-      "kd": 27.9,
-      "ma5": 43.95,
-      "ma20": 46.63,
+      "k": 18.6,
+      "d": 31.1,
+      "kd": 18.6,
+      "ma5": 43.38,
+      "ma20": 46.21,
       "maGolden": false,
       "goldenCross": false,
-      "deathCross": true,
+      "deathCross": false,
       "kRising": false,
-      "volSurge": true,
-      "avgVol20": 102,
+      "volSurge": false,
+      "avgVol20": 88,
       "hitFib": null,
       "fibLevels": [
         {
@@ -20737,14 +20737,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 56.5,
-          "high": 56.9,
-          "low": 56.5,
-          "close": 56.5,
-          "volume": 37
-        },
         {
           "date": "2026-10-23",
           "open": 56.5,
@@ -20975,14 +20967,18 @@
           "high": 43.5,
           "low": 41.85,
           "close": 42.1,
-          "volume": 280
+          "volume": 278
+        },
+        {
+          "date": "2026-12-04",
+          "open": 42.8,
+          "high": 42.8,
+          "low": 41.6,
+          "close": 41.6,
+          "volume": 44
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 0
-        },
         {
           "date": "2026-11-30",
           "score": 0
@@ -20998,6 +20994,10 @@
         {
           "date": "2026-12-03",
           "score": 2
+        },
+        {
+          "date": "2026-12-04",
+          "score": 1
         }
       ]
     },
@@ -22130,21 +22130,21 @@
       "code": "4909",
       "name": "新復興",
       "sector": "PCB",
-      "currentPrice": 35.6,
-      "change": 1.71,
+      "currentPrice": 34.5,
+      "change": -3.09,
       "high": 46.8,
       "low": 22.5,
-      "k": 86.6,
-      "d": 72.5,
-      "kd": 86.6,
-      "ma5": 32.85,
-      "ma20": 29.55,
+      "k": 83.7,
+      "d": 76.2,
+      "kd": 83.7,
+      "ma5": 33.73,
+      "ma20": 29.9,
       "maGolden": false,
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
-      "volSurge": true,
-      "avgVol20": 1061,
+      "volSurge": false,
+      "avgVol20": 1073,
       "hitFib": null,
       "fibLevels": [
         {
@@ -22237,14 +22237,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 38.5,
-          "high": 40.8,
-          "low": 38.3,
-          "close": 39.2,
-          "volume": 3642
-        },
         {
           "date": "2026-10-23",
           "open": 39.2,
@@ -22475,14 +22467,18 @@
           "high": 36.6,
           "low": 33.05,
           "close": 35.6,
-          "volume": 3874
+          "volume": 3866
+        },
+        {
+          "date": "2026-12-04",
+          "open": 36.8,
+          "high": 37.4,
+          "low": 33.85,
+          "close": 34.5,
+          "volume": 1081
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 2
-        },
         {
           "date": "2026-11-30",
           "score": 2
@@ -22498,6 +22494,10 @@
         {
           "date": "2026-12-03",
           "score": 1
+        },
+        {
+          "date": "2026-12-04",
+          "score": 0
         }
       ]
     },
@@ -23269,7 +23269,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 26502,
+      "avgVol20": 26511,
       "hitFib": null,
       "fibLevels": [
         {
@@ -23600,7 +23600,7 @@
           "high": 635.0,
           "low": 583.0,
           "close": 620.0,
-          "volume": 31878
+          "volume": 32056
         }
       ],
       "scoreHistory": [
@@ -24769,7 +24769,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 5877,
+      "avgVol20": 5880,
       "hitFib": 0.5,
       "fibLevels": [
         {
@@ -25100,7 +25100,7 @@
           "high": 1720.0,
           "low": 1605.0,
           "close": 1720.0,
-          "volume": 3894
+          "volume": 3943
         }
       ],
       "scoreHistory": [
@@ -26257,7 +26257,7 @@
       "sector": "光電",
       "currentPrice": 74.1,
       "change": 0.82,
-      "high": 96.2,
+      "high": 108.0,
       "low": 71.8,
       "k": 28.0,
       "d": 29.3,
@@ -27394,7 +27394,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 98165,
+      "avgVol20": 98172,
       "hitFib": 0.5,
       "fibLevels": [
         {
@@ -27725,7 +27725,7 @@
           "high": 276.0,
           "low": 251.0,
           "close": 274.5,
-          "volume": 91532
+          "volume": 91686
         }
       ],
       "scoreHistory": [
@@ -27755,22 +27755,22 @@
       "code": "1815",
       "name": "富喬",
       "sector": "玻纖布",
-      "currentPrice": 132.5,
-      "change": 9.96,
+      "currentPrice": 125.5,
+      "change": -5.28,
       "high": 161.5,
       "low": 56.07,
-      "k": 76.9,
-      "d": 58.8,
-      "kd": 76.9,
-      "ma5": 118.9,
-      "ma20": 119.62,
-      "maGolden": false,
+      "k": 76.3,
+      "d": 64.6,
+      "kd": 76.3,
+      "ma5": 123.3,
+      "ma20": 120.03,
+      "maGolden": true,
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 88172,
-      "hitFib": 0.382,
+      "avgVol20": 85308,
+      "hitFib": 0.5,
       "fibLevels": [
         {
           "ratio": 0,
@@ -27862,14 +27862,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 148.5,
-          "high": 156.0,
-          "low": 137.0,
-          "close": 139.0,
-          "volume": 149487
-        },
         {
           "date": "2026-10-23",
           "open": 139.0,
@@ -28100,14 +28092,18 @@
           "high": 132.5,
           "low": 122.0,
           "close": 132.5,
-          "volume": 95276
+          "volume": 94689
+        },
+        {
+          "date": "2026-12-04",
+          "open": 133.5,
+          "high": 133.5,
+          "low": 125.5,
+          "close": 125.5,
+          "volume": 52461
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 3
-        },
         {
           "date": "2026-11-30",
           "score": 1
@@ -28123,6 +28119,10 @@
         {
           "date": "2026-12-03",
           "score": 1
+        },
+        {
+          "date": "2026-12-04",
+          "score": 2
         }
       ]
     },
@@ -29268,8 +29268,8 @@
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
-      "volSurge": false,
-      "avgVol20": 21149,
+      "volSurge": true,
+      "avgVol20": 22062,
       "hitFib": 0.618,
       "fibLevels": [
         {
@@ -29600,7 +29600,7 @@
           "high": 108.0,
           "low": 101.0,
           "close": 106.5,
-          "volume": 25845
+          "volume": 44095
         }
       ],
       "scoreHistory": [
@@ -29622,7 +29622,7 @@
         },
         {
           "date": "2026-12-03",
-          "score": 1
+          "score": 2
         }
       ]
     },
@@ -30007,7 +30007,7 @@
       "sector": "海運",
       "currentPrice": 72.0,
       "change": 1.41,
-      "high": 74.0,
+      "high": 78.9,
       "low": 63.3,
       "k": 84.7,
       "d": 72.1,
@@ -33394,7 +33394,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 24492,
+      "avgVol20": 24495,
       "hitFib": null,
       "fibLevels": [
         {
@@ -33725,7 +33725,7 @@
           "high": 66.3,
           "low": 64.0,
           "close": 65.9,
-          "volume": 11245
+          "volume": 11315
         }
       ],
       "scoreHistory": [
@@ -33757,10 +33757,10 @@
       "sector": "石化",
       "currentPrice": 26.45,
       "change": 1.73,
-      "high": 29.45,
+      "high": 30.65,
       "low": 25.6,
       "k": 37.7,
-      "d": 33.4,
+      "d": 33.3,
       "kd": 37.7,
       "ma5": 26.23,
       "ma20": 26.71,
@@ -33774,27 +33774,27 @@
       "fibLevels": [
         {
           "ratio": 0,
-          "price": 29.45
+          "price": 29.8
         },
         {
           "ratio": 0.236,
-          "price": 28.54
+          "price": 28.81
         },
         {
           "ratio": 0.382,
-          "price": 27.98
+          "price": 28.2
         },
         {
           "ratio": 0.5,
-          "price": 27.52
+          "price": 27.7
         },
         {
           "ratio": 0.618,
-          "price": 27.07
+          "price": 27.2
         },
         {
           "ratio": 0.786,
-          "price": 26.42
+          "price": 26.5
         },
         {
           "ratio": 1,
@@ -33804,27 +33804,27 @@
       "fibLevels60": [
         {
           "ratio": 0,
-          "price": 29.45
+          "price": 29.8
         },
         {
           "ratio": 0.236,
-          "price": 28.54
+          "price": 28.81
         },
         {
           "ratio": 0.382,
-          "price": 27.98
+          "price": 28.2
         },
         {
           "ratio": 0.5,
-          "price": 27.52
+          "price": 27.7
         },
         {
           "ratio": 0.618,
-          "price": 27.07
+          "price": 27.2
         },
         {
           "ratio": 0.786,
-          "price": 26.42
+          "price": 26.5
         },
         {
           "ratio": 1,
@@ -33834,27 +33834,27 @@
       "fibLevels120": [
         {
           "ratio": 0,
-          "price": 29.45
+          "price": 29.8
         },
         {
           "ratio": 0.236,
-          "price": 28.54
+          "price": 28.81
         },
         {
           "ratio": 0.382,
-          "price": 27.98
+          "price": 28.2
         },
         {
           "ratio": 0.5,
-          "price": 27.52
+          "price": 27.7
         },
         {
           "ratio": 0.618,
-          "price": 27.07
+          "price": 27.2
         },
         {
           "ratio": 0.786,
-          "price": 26.42
+          "price": 26.5
         },
         {
           "ratio": 1,
@@ -33863,52 +33863,52 @@
       ],
       "candles": [
         {
-          "date": "2026-09-21",
-          "open": 28.1,
-          "high": 28.2,
-          "low": 27.75,
-          "close": 27.85,
-          "volume": 5928
+          "date": "2026-10-21",
+          "open": 28.6,
+          "high": 28.65,
+          "low": 28.4,
+          "close": 28.6,
+          "volume": 4350
         },
         {
-          "date": "2026-09-22",
-          "open": 28.1,
-          "high": 28.1,
-          "low": 27.6,
-          "close": 27.85,
-          "volume": 4713
+          "date": "2026-10-22",
+          "open": 28.55,
+          "high": 29.0,
+          "low": 28.5,
+          "close": 28.9,
+          "volume": 6961
         },
         {
-          "date": "2026-09-23",
-          "open": 27.9,
-          "high": 28.2,
-          "low": 27.75,
-          "close": 27.9,
-          "volume": 5462
+          "date": "2026-10-27",
+          "open": 29.2,
+          "high": 29.2,
+          "low": 28.6,
+          "close": 28.8,
+          "volume": 12121
         },
         {
-          "date": "2026-09-24",
-          "open": 27.8,
-          "high": 28.2,
-          "low": 27.8,
+          "date": "2026-10-28",
+          "open": 28.8,
+          "high": 28.85,
+          "low": 28.15,
           "close": 28.15,
-          "volume": 5471
+          "volume": 9268
         },
         {
-          "date": "2026-09-29",
+          "date": "2026-10-29",
           "open": 28.15,
-          "high": 28.25,
-          "low": 27.7,
-          "close": 27.75,
-          "volume": 5992
+          "high": 28.5,
+          "low": 28.15,
+          "close": 28.35,
+          "volume": 2884
         },
         {
-          "date": "2026-09-30",
-          "open": 27.95,
-          "high": 28.3,
-          "low": 27.85,
+          "date": "2026-10-30",
+          "open": 28.3,
+          "high": 28.5,
+          "low": 28.0,
           "close": 28.25,
-          "volume": 7103
+          "volume": 8286
         },
         {
           "date": "2026-11-02",
@@ -34118,7 +34118,7 @@
         },
         {
           "date": "2026-12-02",
-          "score": 0
+          "score": 1
         },
         {
           "date": "2026-12-03",
@@ -41269,7 +41269,7 @@
       "deathCross": true,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 471,
+      "avgVol20": 475,
       "hitFib": 0.618,
       "fibLevels": [
         {
@@ -41600,7 +41600,7 @@
           "high": 526.0,
           "low": 515.0,
           "close": 517.0,
-          "volume": 228
+          "volume": 305
         }
       ],
       "scoreHistory": [
@@ -44255,21 +44255,21 @@
       "code": "5478",
       "name": "智冠",
       "sector": "傳產",
-      "currentPrice": 95.5,
-      "change": 0.32,
+      "currentPrice": 95.7,
+      "change": 0.21,
       "high": 106.0,
       "low": 90.6,
-      "k": 50.8,
-      "d": 55.0,
-      "kd": 50.8,
-      "ma5": 96.04,
-      "ma20": 95.64,
+      "k": 38.9,
+      "d": 49.6,
+      "kd": 38.9,
+      "ma5": 95.88,
+      "ma20": 95.73,
       "maGolden": false,
       "goldenCross": false,
-      "deathCross": true,
+      "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 118,
+      "avgVol20": 108,
       "hitFib": 0.382,
       "fibLevels": [
         {
@@ -44362,14 +44362,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 97.8,
-          "high": 97.8,
-          "low": 97.0,
-          "close": 97.0,
-          "volume": 68
-        },
         {
           "date": "2026-10-23",
           "open": 97.0,
@@ -44600,14 +44592,18 @@
           "high": 96.5,
           "low": 95.5,
           "close": 95.5,
-          "volume": 53
+          "volume": 52
+        },
+        {
+          "date": "2026-12-04",
+          "open": 95.7,
+          "high": 96.0,
+          "low": 95.5,
+          "close": 95.7,
+          "volume": 28
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 1
-        },
         {
           "date": "2026-11-30",
           "score": 1
@@ -44622,6 +44618,10 @@
         },
         {
           "date": "2026-12-03",
+          "score": 1
+        },
+        {
+          "date": "2026-12-04",
           "score": 1
         }
       ]
@@ -45005,21 +45005,21 @@
       "code": "6147",
       "name": "頃邦",
       "sector": "傳產",
-      "currentPrice": 150.0,
-      "change": 3.45,
+      "currentPrice": 144.0,
+      "change": -4.0,
       "high": 238.0,
       "low": 108.5,
-      "k": 74.0,
-      "d": 59.7,
-      "kd": 74.0,
-      "ma5": 143.4,
-      "ma20": 144.65,
-      "maGolden": false,
+      "k": 70.1,
+      "d": 63.2,
+      "kd": 70.1,
+      "ma5": 146.3,
+      "ma20": 144.75,
+      "maGolden": true,
       "goldenCross": false,
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 18686,
+      "avgVol20": 17881,
       "hitFib": null,
       "fibLevels": [
         {
@@ -45112,14 +45112,6 @@
         }
       ],
       "candles": [
-        {
-          "date": "2026-10-22",
-          "open": 215.0,
-          "high": 216.5,
-          "low": 202.5,
-          "close": 203.0,
-          "volume": 15933
-        },
         {
           "date": "2026-10-23",
           "open": 203.0,
@@ -45350,14 +45342,18 @@
           "high": 153.0,
           "low": 144.5,
           "close": 150.0,
-          "volume": 15132
+          "volume": 15058
+        },
+        {
+          "date": "2026-12-04",
+          "open": 154.0,
+          "high": 154.0,
+          "low": 143.5,
+          "close": 144.0,
+          "volume": 7176
         }
       ],
       "scoreHistory": [
-        {
-          "date": "2026-11-27",
-          "score": 1
-        },
         {
           "date": "2026-11-30",
           "score": 0
@@ -45373,6 +45369,10 @@
         {
           "date": "2026-12-03",
           "score": 0
+        },
+        {
+          "date": "2026-12-04",
+          "score": 1
         }
       ]
     },
