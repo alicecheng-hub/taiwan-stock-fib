@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 08:21",
+  "updated": "2026-12-17 11:05",
   "stocks": {
     "0050": {
       "code": "0050",
@@ -3394,7 +3394,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 12077,
+      "avgVol20": 12092,
       "hitFib": 0.786,
       "fibLevels": [
         {
@@ -3725,7 +3725,7 @@
           "high": 276.0,
           "low": 267.0,
           "close": 270.5,
-          "volume": 14037
+          "volume": 14337
         }
       ],
       "scoreHistory": [
@@ -3769,7 +3769,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 3577,
+      "avgVol20": 3579,
       "hitFib": 0.786,
       "fibLevels": [
         {
@@ -4100,7 +4100,7 @@
           "high": 767.0,
           "low": 746.0,
           "close": 759.0,
-          "volume": 2211
+          "volume": 2246
         }
       ],
       "scoreHistory": [
@@ -5644,7 +5644,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": true,
-      "avgVol20": 4641,
+      "avgVol20": 4643,
       "hitFib": null,
       "fibLevels": [
         {
@@ -5975,7 +5975,7 @@
           "high": 1625.0,
           "low": 1520.0,
           "close": 1565.0,
-          "volume": 7173
+          "volume": 7204
         }
       ],
       "scoreHistory": [
@@ -7144,7 +7144,7 @@
       "deathCross": false,
       "kRising": true,
       "volSurge": false,
-      "avgVol20": 42324,
+      "avgVol20": 42424,
       "hitFib": 0.786,
       "fibLevels": [
         {
@@ -7475,7 +7475,7 @@
           "high": 2105.0,
           "low": 2060.0,
           "close": 2090.0,
-          "volume": 32037
+          "volume": 34041
         }
       ],
       "scoreHistory": [
@@ -7519,7 +7519,7 @@
       "deathCross": false,
       "kRising": true,
       "volSurge": false,
-      "avgVol20": 11598,
+      "avgVol20": 11623,
       "hitFib": 0.786,
       "fibLevels": [
         {
@@ -7850,7 +7850,7 @@
           "high": 3655.0,
           "low": 3570.0,
           "close": 3610.0,
-          "volume": 9993
+          "volume": 10493
         }
       ],
       "scoreHistory": [
@@ -12769,7 +12769,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": true,
-      "avgVol20": 72647,
+      "avgVol20": 72677,
       "hitFib": null,
       "fibLevels": [
         {
@@ -13100,7 +13100,7 @@
           "high": 112.5,
           "low": 102.5,
           "close": 112.5,
-          "volume": 120457
+          "volume": 121057
         }
       ],
       "scoreHistory": [
@@ -18769,7 +18769,7 @@
       "deathCross": false,
       "kRising": true,
       "volSurge": false,
-      "avgVol20": 18427,
+      "avgVol20": 18428,
       "hitFib": null,
       "fibLevels": [
         {
@@ -19100,7 +19100,7 @@
           "high": 1040.0,
           "low": 998.0,
           "close": 1035.0,
-          "volume": 12741
+          "volume": 12759
         }
       ],
       "scoreHistory": [
@@ -22894,7 +22894,7 @@
       "deathCross": false,
       "kRising": true,
       "volSurge": true,
-      "avgVol20": 38511,
+      "avgVol20": 38588,
       "hitFib": 0.618,
       "fibLevels": [
         {
@@ -23225,7 +23225,7 @@
           "high": 189.0,
           "low": 171.5,
           "close": 186.0,
-          "volume": 109426
+          "volume": 110969
         }
       ],
       "scoreHistory": [
@@ -24769,7 +24769,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": false,
-      "avgVol20": 6319,
+      "avgVol20": 6320,
       "hitFib": null,
       "fibLevels": [
         {
@@ -25100,7 +25100,7 @@
           "high": 1870.0,
           "low": 1745.0,
           "close": 1830.0,
-          "volume": 7393
+          "volume": 7413
         }
       ],
       "scoreHistory": [
@@ -25894,7 +25894,7 @@
       "deathCross": false,
       "kRising": true,
       "volSurge": false,
-      "avgVol20": 1904,
+      "avgVol20": 1905,
       "hitFib": 0.786,
       "fibLevels": [
         {
@@ -26225,7 +26225,7 @@
           "high": 4380.0,
           "low": 4165.0,
           "close": 4280.0,
-          "volume": 1279
+          "volume": 1290
         }
       ],
       "scoreHistory": [
@@ -34100,7 +34100,7 @@
           "high": 25.6,
           "low": 25.05,
           "close": 25.2,
-          "volume": 20123
+          "volume": 20124
         }
       ],
       "scoreHistory": [
@@ -36394,7 +36394,7 @@
       "deathCross": false,
       "kRising": true,
       "volSurge": false,
-      "avgVol20": 821,
+      "avgVol20": 824,
       "hitFib": null,
       "fibLevels": [
         {
@@ -36725,7 +36725,7 @@
           "high": 987.0,
           "low": 946.0,
           "close": 968.0,
-          "volume": 770
+          "volume": 825
         }
       ],
       "scoreHistory": [
@@ -42394,7 +42394,7 @@
       "deathCross": false,
       "kRising": false,
       "volSurge": true,
-      "avgVol20": 3286,
+      "avgVol20": 3288,
       "hitFib": 0.236,
       "fibLevels": [
         {
@@ -42725,7 +42725,7 @@
           "high": 727.0,
           "low": 695.0,
           "close": 706.0,
-          "volume": 5762
+          "volume": 5792
         }
       ],
       "scoreHistory": [
@@ -47600,7 +47600,7 @@
           "high": 28.55,
           "low": 28.1,
           "close": 28.15,
-          "volume": 6658
+          "volume": 6659
         }
       ],
       "scoreHistory": [
@@ -48725,7 +48725,7 @@
           "high": 5505.0,
           "low": 5210.0,
           "close": 5505.0,
-          "volume": 2012
+          "volume": 2028
         }
       ],
       "scoreHistory": [
